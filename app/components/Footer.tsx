@@ -32,7 +32,7 @@ const links = [
 
 function Column({ title, children }: { title: string; children: React.ReactNode }) {  return (
     <div>
-      <h2 className="mb-4 text-xl font-bold text-[#F2A31B]">{title}</h2>
+      <h2 className="mb-4 text-xl font-bold text-[#E5A93C]">{title}</h2>
       {children}
     </div>
   )
@@ -40,7 +40,7 @@ function Column({ title, children }: { title: string; children: React.ReactNode 
 
 export default function Footer() {
   return (
-    <footer className={`${notoSerif.className} border-t-2 border-[#F2A31B] bg-[#14466B] text-white`}>
+    <footer className={`${notoSerif.className} border-t-2 border-[#E5A93C] bg-[#6B1E2E] text-white`}>
       <div className="mx-auto grid max-w-7xl gap-8 px-4 py-10 text-left sm:grid-cols-2 lg:grid-cols-4">
         <Column title="Address">
           <address className="not-italic leading-8">
@@ -51,12 +51,12 @@ export default function Footer() {
         <Column title="Contact">
           <ul className="space-y-2">
             <li>
-              <a href={`tel:${PHONE.replace(/\s/g, '')}`} className="inline-flex items-center gap-3 hover:text-[#F2A31B]">
+              <a href={`tel:${PHONE.replace(/\s/g, '')}`} className="inline-flex items-center gap-3 hover:text-[#E5A93C]">
                 <FaMobileAlt aria-hidden="true" /> {PHONE}
               </a>
             </li>
             <li>
-              <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-3 break-all hover:text-[#F2A31B]">
+              <a href={`mailto:${EMAIL}`} className="inline-flex items-center gap-3 break-all hover:text-[#E5A93C]">
                 <FaEnvelope aria-hidden="true" className="shrink-0" /> {EMAIL}
               </a>
             </li>
@@ -67,7 +67,7 @@ export default function Footer() {
           <ul className="space-y-2">
             {links.map((link) => (
               <li key={link.href}>
-                <Link href={link.href} className="hover:text-[#F2A31B]">
+                <Link href={link.href} className="hover:text-[#E5A93C]">
                   {link.label}
                 </Link>
               </li>

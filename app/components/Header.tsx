@@ -54,7 +54,7 @@ function Brand() {
         priority
         className="h-18 w-18 shrink-0 object-contain md:h-32 md:w-32"
       />
-      <span className="font-serif text-[#14466B]">
+      <span className="font-serif text-[#6B1E2E]">
         <span className={`${tangerine.className} block text-3xl font-bold leading-tight sm:text-3xl md:text-5xl`}
         style={{ WebkitTextStroke: '0.4px' }}>
           Sri Sri Radha Kunj Bihari Mandir
@@ -86,10 +86,10 @@ function Socials() {
 function Contact() {
   return (
     <address className="text-sm not-italic text-slate-700">
-      <a href={`tel:${PHONE.replace(/\s/g, '')}`} className="block hover:text-[#14466B]">
+      <a href={`tel:${PHONE.replace(/\s/g, '')}`} className="block hover:text-[#6B1E2E]">
         {PHONE}
       </a>
-      <a href={`mailto:${EMAIL}`} className="block break-all hover:text-[#14466B]">
+      <a href={`mailto:${EMAIL}`} className="block break-all hover:text-[#6B1E2E]">
         {EMAIL}
       </a>
       {/* <p className="mt-1 max-w-xs md:ml-auto">{ADDRESS}</p> */}
@@ -104,7 +104,7 @@ export default function Header() {
   return (
     <>
       {/* Desktop top section: scrolls away */}
-      <header className="hidden bg-linear-to-b from-[#A9D8F5] to-[#EAF6FD] md:block">
+      <header className="hidden bg-linear-to-b from-[#FBE3B5] to-[#FFF8EA] md:block">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4">
           <Brand />
           <div className="flex flex-col items-end gap-2 text-right">
@@ -117,14 +117,14 @@ export default function Header() {
       {/* Stays at the top while scrolling */}
       <nav className={`${noto_serif_jp.className} text-xl  sticky top-0 z-50 shadow-md`}>
         {/* Mobile bar */}
-        <div className="flex items-center justify-between gap-3 bg-linear-to-b from-[#A9D8F5] to-[#EAF6FD] px-4 py-1 pt-2 md:hidden">
+        <div className="flex items-center justify-between gap-3 bg-linear-to-b from-[#FBE3B5] to-[#FFF8EA] px-4 py-1 pt-2 md:hidden">
           <Brand />
           <button
             type="button"
             onClick={() => setOpen(!open)}
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
-            className="shrink-0 rounded p-2 text-2xl text-[#14466B]"
+            className="shrink-0 rounded p-2 text-2xl text-[#6B1E2E]"
           >
             {open ? <FaTimes /> : <FaBars />}
           </button>
@@ -132,30 +132,30 @@ export default function Header() {
 
         {/* Desktop menu */}
         <>
-          <div className="hidden items-center justify-center gap-10 bg-[#14466B] py-1.5 font-bold text-white md:flex ">
+          <div className="hidden items-center justify-center gap-10 bg-[#6B1E2E] py-1.5 font-bold text-white md:flex ">
             {links.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
-                className="hover:text-[#F2A31B]"
+                className="hover:text-[#E5A93C]"
               >
                 {link.label}
               </Link>
             ))}
             <Link
               href="/donate"
-              className="rounded-full bg-[#F2A31B] px-6 py-2 text-[#1B2A3A] hover:bg-[#FFB93D] font-bold"
+              className="rounded-full bg-[#E5A93C] px-6 py-2 text-[#2E1A12] hover:bg-[#F4C15D] font-bold"
             >
               Donate
             </Link>
           </div>
-          <div className="h-0.5 bg-[#F2A31B]"></div>
+          <div className="h-0.5 bg-[#E5A93C]"></div>
         </>
 
         {/* Mobile menu */}
         {open && (
           <div className="max-h-[calc(100dvh-5rem)] overflow-y-auto bg-white md:hidden">
-            <div className="flex flex-col bg-[#14466B] px-4 py-3 text-white">
+            <div className="flex flex-col bg-[#6B1E2E] px-4 py-3 text-white">
               {links.map((link) => (
                 <Link
                   key={link.href}
@@ -169,7 +169,7 @@ export default function Header() {
               <Link
                 href="/donate"
                 onClick={close}
-                className="mt-4 rounded-full bg-[#F2A31B] py-3 text-center font-bold text-[#1B2A3A]"
+                className="mt-4 rounded-full bg-[#E5A93C] py-3 text-center font-bold text-[#2E1A12]"
               >
                 Donate
               </Link>
