@@ -25,3 +25,47 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+
+@keyframes temple-breathing {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.035);
+  }
+}
+
+.temple-breathing {
+  animation: temple-breathing 16s ease-in-out infinite;
+  transform-origin: center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .temple-breathing {
+    animation: none;
+  }
+}
+
+@keyframes temple-glow {
+  0%,
+  100% {
+    opacity: 0.15;
+  }
+
+  50% {
+    opacity: 0.35;
+  }
+}
+
+.temple-glow {
+  animation: temple-glow 16s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .temple-glow {
+    animation: none;
+  }
+}

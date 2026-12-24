@@ -1,0 +1,15 @@
+[
+  {
+    "image": "/images/file_000000004b80921182b748454654fac4.png",
+    "buttonText": "Donate Now",
+    "buttonLink": "/donate"
+  },
+  {
+    "image": "https://drive.google.com/uc?export=view&id=1EzFdECmndyn3m-D9AjQaDQT3gWaNm14d",
+    "buttonText": "View Events",
+    "buttonLink": "/events"
+  },
+  {
+    "image": "/images/file_000000004b80921182b748454654fac4.png"
+  }
+]
