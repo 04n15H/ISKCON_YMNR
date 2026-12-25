@@ -162,22 +162,22 @@ export default function TempleInfoSection() {
 
                     <div className="relative z-10">
                         <h2 className={`${charm.className}
-                            mt-5 text-4xl font-bold
+                            mt-3 text-4xl font-bold
                             text-[#702438]
-                            sm:text-5xl lg:text-6xl
+                            sm:text-5xl lg:text-5xl
                         `}>
                             About the Temple
                         </h2>
 
-                        <div className="mt-5 flex items-center gap-2">
+                        <div className="mt-4 flex items-center gap-2">
                             <span className="h-[3px] w-12 rounded-full bg-[#C69B45]" />
                             <span className="h-[3px] w-3 rounded-full bg-[#D9B66E]" />
                         </div>
 
                         <div className={`${charm.className}
-                            mt-5 max-w-3xl space-y-5
-                            text-[17px] leading-8
-                            text-[#49372D] sm:text-xl font-bold
+                            mt-3 max-w-3xl space-y-5
+                            text-[19px] leading-8 sm:leading-10
+                            text-[#49372D] sm:text-2xl font-bold [word-spacing:0.4rem]
                         `}>
                             <p>
                                 Sri Sri Radha Kunj Bihari Mandir is a
@@ -209,7 +209,7 @@ export default function TempleInfoSection() {
                         </div>
 
                         {/* Explore More */}
-                        <div className="mt-8">
+                        <div className="sm:mt-8">
                             <Link
                                 href="#top"
                                 className={`
@@ -250,7 +250,7 @@ export default function TempleInfoSection() {
                     />
 
                     <div className="relative z-10">
-                        <div className="mb-6">
+                        <div className="mb-2">
                             <h2 className={`${charm.className}
                                 mt-2 text-3xl font-bold
                                 text-[#702438] sm:text-5xl
@@ -280,7 +280,7 @@ export default function TempleInfoSection() {
                                         text-[17px] font-semibold
                                         ${charm.className}
                                         leading-5 text-[#702438]
-                                        sm:text-[19px]
+                                        text-[19px] sm:text-[21px]
                                     `}>
                                         {item.name}
                                     </span>
@@ -289,7 +289,7 @@ export default function TempleInfoSection() {
                                         whitespace-nowrap text-right
                                         text-[17px] font-semibold
                                         tabular-nums text-[#49372D]
-                                        sm:text-[19px]
+                                        sm:text-xl
                                     `}>
                                         {item.time}
                                     </span>

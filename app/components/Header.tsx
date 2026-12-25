@@ -28,7 +28,7 @@ const ADDRESS =
 const socials = [
   { label: 'Facebook', href: 'https://www.facebook.com/ISKCONYamunanagarofficial/', Icon: FaFacebookF, color: 'bg-[#1877F2]' },
   { label: 'YouTube', href: 'https://www.youtube.com/@ISKCON_Yamunanagar_official', Icon: FaYoutube, color: 'bg-[#CC0000]' },
-  { label: 'WhatsApp', href: '#', Icon: FaWhatsapp, color: 'bg-[#1FA855]' },
+  { label: 'WhatsApp', href: 'https://www.whatsapp.com/channel/0029Vb8Kgw1AjPXMrFrEmy15', Icon: FaWhatsapp, color: 'bg-[#1FA855]' },
   { label: 'Instagram', href: 'https://www.instagram.com/iskcon_yamunanagar_official/', Icon: FaInstagram, color: 'bg-[#C13584]' },
 ]
 
