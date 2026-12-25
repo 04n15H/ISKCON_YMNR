@@ -104,7 +104,7 @@ export default function Header() {
   return (
     <>
       {/* Desktop top section: scrolls away */}
-      <header className="hidden bg-linear-to-b from-[#FBE3B5] to-[#FFF8EA] md:block">
+      <header className="hidden bg-linear-to-b from-[#FBE3B5] to-[#FFF8EA] md:block" id="top">
         <div className="mx-auto flex max-w-7xl items-center justify-between gap-6 px-4 py-4">
           <Brand />
           <div className="flex flex-col items-end gap-2 text-right">

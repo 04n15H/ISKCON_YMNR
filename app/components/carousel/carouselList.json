@@ -10,6 +10,9 @@
     "buttonLink": "/events"
   },
   {
-    "image": "/images/file_000000004b80921182b748454654fac4.png"
+    "image": "https://drive.google.com/uc?export=view&id=1UBP4wVg47cpD_TAG1JDtIecI0xoQ_tHO",
+    "buttonText":"Nav Mandir Nirman",
+    "buttonLink": "/donate"
+
   }
 ]
