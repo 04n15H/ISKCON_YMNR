@@ -112,3 +112,15 @@ body {
 .animate-aura-drift {
     animation: aura-drift 8s ease-in-out infinite;
 }
+
+/* Mobile: Maroon */
+:root {
+  --bprogress-color: #6B1E2E;
+}
+
+/* Laptop/Desktop: Amber */
+@media (min-width: 768px) {
+  :root {
+    --bprogress-color: #E5A93C;
+  }
+}
