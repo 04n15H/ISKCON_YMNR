@@ -114,13 +114,15 @@ body {
 }
 
 /* Mobile: Maroon */
-:root {
-  --bprogress-color: #6B1E2E;
+@media (max-width: 767px) {
+  .bprogress .bar {
+    background: #6B1E2E !important;
+  }
 }
 
-/* Laptop/Desktop: Amber */
+/* Desktop: Amber */
 @media (min-width: 768px) {
-  :root {
-    --bprogress-color: #E5A93C;
+  .bprogress .bar {
+    background: #E5A93C !important;
   }
 }

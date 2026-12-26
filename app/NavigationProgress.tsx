@@ -1,4 +1,3 @@
-
 'use client'
 
 import {
@@ -81,9 +80,9 @@ export default function NavigationProgress({
   }, [])
 
   return (
-   <ProgressProvider
-  color="var(--bprogress-color)"
-  height="3px"
+<ProgressProvider
+  color="#E5A93C"
+  height="2px"
   delay={PROGRESS_DELAY}
   options={{
     showSpinner: false,
@@ -92,8 +91,8 @@ export default function NavigationProgress({
   }}
   targetPreprocessor={targetPreprocessor}
 >
-  <NavigationProgressWatchdog />
-  {children}
-</ProgressProvider>
+      <NavigationProgressWatchdog />
+      {children}
+    </ProgressProvider>
   )
 }
